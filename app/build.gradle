@@ -5,7 +5,7 @@ android {
     compileSdk 37
     defaultConfig {
         applicationId "com.quad9.aegis"
-        minSdkVersion 23
+        minSdkVersion 24
         targetSdkVersion 37
         versionCode 109
         versionName "1.2.4"
@@ -57,7 +57,7 @@ dependencies {
     implementation 'androidx.preference:preference:1.2.1'
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     implementation "androidx.activity:activity:1.13.0"
-    implementation 'androidx.core:core-ktx:1.19.1'
+    implementation 'androidx.core:core-ktx:1.20.0'
 
     implementation 'com.google.code.gson:gson:2.15.0'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'

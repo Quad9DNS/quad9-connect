@@ -1,0 +1,1 @@
+- Minimum supported Android version is now 7.0 (API 24), up from previous 6.0 (API 23)
