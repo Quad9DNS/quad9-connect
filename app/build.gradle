@@ -5,7 +5,7 @@ android {
     compileSdk 37
     defaultConfig {
         applicationId "com.quad9.aegis"
-        minSdkVersion 23
+        minSdkVersion 24
         targetSdkVersion 37
         versionCode 109
         versionName "1.2.4"
